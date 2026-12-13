@@ -1,0 +1,11 @@
+id_registro,cep,idade,sexo,diagnostico
+1,18052-780,34,F,Depressão
+2,18052-110,31,F,Hipertensão
+3,18055-420,38,F,Diabetes
+4,18040-120,42,M,Asma
+5,18043-500,47,M,Diabetes
+6,18047-090,45,M,Asma
+7,18080-210,22,M,HIV+
+8,18081-340,25,M,HIV+
+9,18085-600,28,M,HIV+
+10,18105-001,67,F,Oncologia

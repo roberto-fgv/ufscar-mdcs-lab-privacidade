@@ -1,0 +1,21 @@
+coluna_lab,variavel_original_cetic,papel_privacidade,categoria_lgpd,descricao_codigos
+regiao,COD_REGIAO_2,Quasi-identifier (generalizado),Dado demográfico agregado,"Macrorregião brasileira (Sudeste, Nordeste, Sul, Norte, Centro-Oeste)"
+uf,COD_UF,Quasi-identifier,Dado demográfico,Sigla da Unidade da Federação (27 UFs)
+area,AREA,Quasi-identifier,Dado demográfico,Urbana ou Rural
+classe_economica,CLASSE_2015,Quasi-identifier,Dado socioeconômico,"Critério Brasil 2015 (A, B, C, DE)"
+renda_familiar_cod,RENDA_FAMILIAR_2,Quasi-identifier,Dado socioeconômico,1=Até 1 SM; 2=1-2 SM; 3=2-3 SM; 4=3-5 SM; 5=5-10 SM; 6=>10 SM; 7=Sem renda; 97/98=NS/NR
+sexo,SEXO,Quasi-identifier,Dado demográfico,Masculino ou Feminino
+idade,IDADE,Quasi-identifier (alta granularidade),Dado demográfico,Idade exata do respondente em anos
+faixa_etaria,FAIXA_ETARIA,Quasi-identifier (generalizado),Dado demográfico,"Faixas etárias (10-15, 16-24, 25-34, 35-44, 45-59, 60+)"
+escolaridade_detalhada_cod,GRAU_INSTRUCAO_1,Quasi-identifier (alta granularidade),Dado socioeconômico,Escolaridade detalhada em 20 níveis (1 a 20; 97/98=NS/NR)
+escolaridade_agrupada,GRAU_INST_1,Quasi-identifier (generalizado),Dado socioeconômico,"4 níveis: Analfabeto/Ed. Infantil, Fundamental, Médio, Superior"
+raca_cor,RACA,"Quasi-identifier e Dado Sensível (LGPD Art. 5º, II)",Origem racial ou étnica,"Branca, Preta, Parda, Amarela, Indígena, Não respondeu"
+religiao,RELIGIAO,"Atributo Sensível (LGPD Art. 5º, II)",Convicção religiosa,Religião ou culto declarado pelo respondente
+usou_ia_gen_3m,C13A,Atributo comportamental,Uso de IA generativa,"0=Não, 1=Sim, 97=NS, 98=NR, 99=Não se aplica"
+nao_usou_ia_por_privacidade,C13C_D,Atributo comportamental (Tema 7),Percepção de privacidade em IA,"Não usou IA por preocupação com segurança/privacidade (0=Não, 1=Sim, 99=NA)"
+adotou_seguranca_2fa,I1A_J,Atributo comportamental (Tema 7),Prática de segurança digital,"Adotou senhas fortes ou verificação em duas etapas (0=Não, 1=Sim, 99=NA)"
+mudou_config_privacidade,I1A_K,Atributo comportamental (Tema 7),Prática de privacidade digital,"Mudou configurações de privacidade para limitar compartilhamento (0=Não, 1=Sim, 99=NA)"
+acessou_govbr_12m,G5_A,Atributo comportamental,Governo eletrônico,"Acessou Gov.br para serviço público próprio nos últimos 12 meses (0=Não, 1=Sim, 99=NA)"
+nao_usou_egov_por_privacidade,G3A_E,Atributo comportamental (Tema 7),Desconfiança/privacidade em e-gov,"Não usou e-gov por preocupação com proteção de dados (0=Não, 1=Sim, 99=NA)"
+usou_saude_publica_online,G1_B,Atributo Sensível (saúde),Uso de serviços de saúde pública,"Buscou ou usou serviços de saúde pública online (0=Não, 1=Sim, 99=NA)"
+apostou_cassino_online,C14_B,Atributo comportamental sensível,Apostas online / tigrinho,"Fez aposta em cassino online nos últimos 3 meses (0=Não, 1=Sim, 99=NA)"
